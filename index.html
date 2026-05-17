@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>โตขึ้นทุกครั้งที่กด</title>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: black;
+      overflow: hidden;
+      user-select: none;
+      cursor: pointer;
+    }
+
+    #text {
+      color: white;
+      font-size: 50px;
+      font-family: sans-serif;
+      font-weight: bold;
+      transition: 0.15s;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="text">ควย</div>
+
+  <script>
+    const text = document.getElementById("text");
+    let size = 50;
+
+    document.body.addEventListener("click", () => {
+      size += 20;
+      text.style.fontSize = size + "px";
+    });
+  </script>
+
+</body>
+</html>
